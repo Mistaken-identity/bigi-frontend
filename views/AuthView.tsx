@@ -213,14 +213,14 @@ export const AuthView: FC<{ users: User[], onLogin: (user: User) => void; onSign
                             <label htmlFor="firstName" className="form-label text-black">First Name <span className="text-red-500">*</span></label>
                             <div className="relative mt-1">
                                 <UserIcon className="h-5 w-5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"/>
-                                <input id="firstName" name="firstName" type="text" required value={formData.firstName} onChange={handleChange} className="form-input pl-10" autoFocus placeholder="e.g. Jane"/>
+                                <input id="firstName" name="firstName" type="text" required value={formData.firstName} onChange={handleChange} className="form-input pl-10" autoFocus placeholder="e.g. Jude"/>
                             </div>
                         </div>
                         <div>
                             <label htmlFor="lastName" className="form-label text-black">Last Name <span className="text-red-500">*</span></label>
                              <div className="relative mt-1">
                                 <UserIcon className="h-5 w-5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"/>
-                                <input id="lastName" name="lastName" type="text" required value={formData.lastName} onChange={handleChange} className="form-input pl-10" placeholder="e.g. Doe"/>
+                                <input id="lastName" name="lastName" type="text" required value={formData.lastName} onChange={handleChange} className="form-input pl-10" placeholder="e.g. Kimathi"/>
                             </div>
                         </div>
                          <div>

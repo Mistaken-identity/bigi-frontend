@@ -174,7 +174,7 @@ export const AuthView: FC<{ users: User[], onLogin: (user: User) => void; onSign
                               <label htmlFor="email" className="form-label text-black">Email address <span className="text-red-500">*</span></label>
                               <div className="mt-1 relative">
                                   <EnvelopeIcon className="h-5 w-5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"/>
-                                  <input id="email" name="email" type="email" autoComplete="email" required value={formData.email} onChange={handleChange} className="form-input pl-10" autoFocus placeholder="you@example.com"/>
+                                  <input id="email" name="email" type="email" autoComplete="email" required value={formData.email} onChange={handleChange} className="form-input pl-10" autoFocus placeholder="you@gmail.com"/>
                               </div>
                           </div>
                           <div>

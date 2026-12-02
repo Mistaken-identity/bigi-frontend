@@ -34,7 +34,7 @@ export const ContactUsView: FC = () => {
                         <div className="bg-green-50 border-l-4 border-green-500 p-8 rounded-r-lg text-center flex flex-col items-center justify-center h-full">
                             <CheckCircleIcon className="w-16 h-16 text-green-500 mb-4" />
                             <h3 className="text-2xl font-bold text-gray-900">Message Sent!</h3>
-                            <p className="text-gray-700 mt-2">Thank you for contacting us. We've received your message and will get back to you within 24 hours.</p>
+                            <p className="text-gray-700 mt-2">Thank you for contacting Bigi. We've received your message and will get back to you within 24 hours.</p>
                         </div>
                     ) : (
                         <form onSubmit={handleSubmit} className="space-y-6">
